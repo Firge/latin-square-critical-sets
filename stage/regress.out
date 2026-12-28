@@ -1,0 +1,60 @@
+n=3 clues=3 unique_dfs_nodes=7 private_trade_sizes={6: 3}
+PASS: 3 clues, 1 full completion, 3 deletion witnesses, 7 search nodes
+n=4 clues=6 unique_dfs_nodes=11 private_trade_sizes={4: 1, 7: 2, 8: 3}
+PASS: 6 clues, 1 full completion, 6 deletion witnesses, 11 search nodes
+n=5 clues=10 unique_dfs_nodes=16 private_trade_sizes={8: 7, 10: 3}
+PASS: 10 clues, 1 full completion, 10 deletion witnesses, 16 search nodes
+n=6 clues=15 unique_dfs_nodes=22 private_trade_sizes={9: 5, 11: 3, 12: 6, 14: 1}
+PASS: 15 clues, 1 full completion, 15 deletion witnesses, 22 search nodes
+n=7 clues=21 unique_dfs_nodes=29 private_trade_sizes={9: 1, 10: 3, 12: 2, 13: 3, 14: 7, 15: 4, 16: 1}
+PASS: 21 clues, 1 full completion, 21 deletion witnesses, 29 search nodes
+n=8 clues=28 unique_dfs_nodes=37 private_trade_sizes={4: 1, 10: 5, 11: 3, 13: 1, 14: 5, 15: 5, 16: 3, 17: 1, 18: 2, 20: 1, 22: 1}
+PASS: 28 clues, 1 full completion, 28 deletion witnesses, 37 search nodes
+PASS: 48 clues, 1 full completion, 48 deletion witnesses, 142 search nodes
+PASS: 62 clues, 1 full completion, 62 deletion witnesses, 224 search nodes
+PASS: 78 clues, 1 full completion, 78 deletion witnesses, 331 search nodes
+PASS: 79 clues, 1 full completion, 79 deletion witnesses, 241 search nodes
+PASS: 62 clues, 1 full completion, 62 deletion witnesses, 239 search nodes
+PASS: 62 clues, 1 full completion, 62 deletion witnesses, 202 search nodes
+PASS small orders, encoding, reconstruction and corruptions
+48 076 175 217 347 450 561 632 703 724
+bridge62 062 104 247 386 418 530 678 748 785 823 851
+79 073 102 296 389 497 529 640 758 815 859 934 961
+make: `build/lrat-check' is up to date.
+make: `build/drat-trim' is up to date.
+PASS: 62 clues, 1 full completion, 62 deletion witnesses, 224 search nodes
+n=10 clues=62 unique_dfs_nodes=355 private_trade_sizes={6: 2, 8: 1, 9: 1, 10: 3, 12: 2, 13: 1, 14: 4, 15: 1, 16: 1, 17: 2, 19: 2, 20: 2, 21: 3, 22: 2, 23: 3, 25: 2, 26: 1, 27: 6, 29: 5, 30: 1, 31: 5, 32: 1, 33: 1, 34: 1, 35: 5, 36: 4}
+<temporary-directory> vars 1000 clauses 13863 RUP additions 23 hints 1945
+c VERIFIED
+s VERIFIED
+PASS: 78 clues, 1 full completion, 78 deletion witnesses, 331 search nodes
+n=11 clues=78 unique_dfs_nodes=413 private_trade_sizes={10: 2, 11: 2, 12: 1, 14: 4, 15: 3, 16: 2, 17: 3, 18: 2, 19: 2, 20: 2, 21: 3, 22: 2, 24: 1, 25: 2, 26: 2, 27: 3, 28: 5, 29: 6, 30: 6, 31: 4, 32: 5, 33: 3, 34: 3, 35: 3, 36: 3, 37: 3, 38: 1}
+<temporary-directory> vars 1331 clauses 20407 RUP additions 25 hints 2315
+c VERIFIED
+s VERIFIED
+PASS: 79 clues, 1 full completion, 79 deletion witnesses, 241 search nodes
+n=11 clues=79 unique_dfs_nodes=230 private_trade_sizes={6: 3, 8: 1, 10: 2, 11: 5, 12: 6, 13: 2, 14: 4, 17: 3, 19: 2, 20: 1, 21: 2, 25: 9, 27: 5, 29: 5, 31: 4, 32: 2, 33: 6, 35: 7, 36: 2, 37: 3, 38: 2, 39: 1, 40: 2}
+<temporary-directory> vars 1331 clauses 20408 RUP additions 19 hints 1892
+c VERIFIED
+s VERIFIED
+PASS: 62 clues, 1 full completion, 62 deletion witnesses, 239 search nodes
+n=10 clues=62 unique_dfs_nodes=274 private_trade_sizes={6: 2, 8: 2, 10: 1, 11: 1, 12: 3, 15: 2, 16: 1, 17: 2, 18: 1, 19: 1, 20: 1, 21: 3, 22: 3, 23: 3, 24: 2, 25: 6, 27: 5, 28: 3, 29: 2, 31: 2, 32: 4, 33: 3, 34: 1, 35: 3, 36: 3, 37: 2}
+<temporary-directory> vars 1000 clauses 13863 RUP additions 21 hints 1719
+c VERIFIED
+s VERIFIED
+PASS: 62 clues, 1 full completion, 62 deletion witnesses, 202 search nodes
+n=10 clues=62 unique_dfs_nodes=230 private_trade_sizes={4: 1, 6: 3, 8: 2, 10: 1, 12: 2, 13: 1, 14: 1, 15: 1, 16: 2, 17: 3, 18: 1, 19: 3, 21: 4, 22: 1, 23: 3, 25: 3, 27: 4, 29: 9, 30: 3, 31: 7, 32: 1, 33: 4, 36: 2}
+<temporary-directory> vars 1000 clauses 13863 RUP additions 15 hints 1427
+c VERIFIED
+s VERIFIED
+PASS truncated proofs rejected
+ROW 2 25 0 0 0 0.000130916
+END 3 Hall 0
+ROW 8 291 0 0 0 0.000165541
+END 9 Hall 0
+ROW 28 4916 22 22 22 0.00341092
+END 29 Hall 22
+n=8 clues=35 unique_dfs_nodes=138 private_trade_sizes={7: 1, 10: 2, 16: 2, 17: 7, 18: 4, 21: 12, 23: 2, 24: 1, 27: 2, 28: 2}
+PASS: 35 clues, 1 full completion, 35 deletion witnesses, 123 search nodes
+c VERIFIED
+s VERIFIED

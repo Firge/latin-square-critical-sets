@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this construction or verification code, please cite this repository."
-title: "A 48-entry critical set in a Latin square of order 9"
+title: "Large critical sets in Latin squares of orders 9, 10 and 11"
 type: software
 authors:
   - family-names: Sokolov
@@ -8,5 +8,5 @@ authors:
     alias: Firge
 repository-code: "https://github.com/Firge/latin-square-critical-sets"
 url: "https://github.com/Firge/latin-square-critical-sets"
-version: 0.1.0
+version: 0.2.0
 date-released: 2026-12-28

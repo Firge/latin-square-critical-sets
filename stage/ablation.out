@@ -1,0 +1,10 @@
+unique 1 possible 318 valid 245 uncovered 0 deficiency 0 solved 1
+remove 491 (605)
+unique 1 possible 332 valid 230 uncovered 7 deficiency 12 solved 0
+works 605
+extensions 332 102 2 2 1
+unique 1 possible 480 valid 366 uncovered 0 deficiency 0 solved 1
+remove 859 (859)
+unique 1 possible 500 valid 216 uncovered 29 deficiency 42 solved 0
+works 859
+extensions 500 284 1 1 1

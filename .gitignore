@@ -8,3 +8,4 @@ regenerated/
 *.log
 results/catalog.json
 results/classes.csv
+critical-sets-local.zip
