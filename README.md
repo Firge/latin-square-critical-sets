@@ -12,7 +12,7 @@ As of 28 December 2026, the latest lower bound listed in [OEIS A063437](https://
 
 The result establishes
 
-$$48 \leq \operatorname{lcs}(9) \leq 57.$$
+**48 ≤ lcs(9) ≤ 57**
 
 Here, lcs(n) is the largest possible size of a critical set in an order-n Latin square. The upper bound follows from Bean and Mahmoodian's [general bound](https://arxiv.org/abs/math/0107159), n² − 3n + 3. The exact maximum remains open. Computational checks passed. Independent external review and priority confirmation are pending.
 
