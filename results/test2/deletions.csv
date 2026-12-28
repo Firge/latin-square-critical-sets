@@ -1,0 +1,2 @@
+row,column,symbol,alternatives_excluding_L,min_changed_cells,alternative
+0,0,0,1,4,1001

@@ -1,0 +1,4 @@
+row,column,symbol,alternatives_excluding_L,min_changed_cells,alternative
+0,0,0,1,6,210102021
+0,1,1,1,6,021102210
+1,0,1,1,6,012201120
